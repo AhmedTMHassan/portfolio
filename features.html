@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ahmed Hassan · Portfolio Features</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="home-hero">
+        <div class="container py-5">
+            <p class="eyebrow">DATA VISUALISATION CA2</p>
+            <h1>Portfolio features</h1>
+            <p class="lead hero-lead">Ahmed Hassan · a list of the Bootstrap components and dynamic features used in my
+                portfolio website, and where it is hosted.</p>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="section-pad">
+            <div class="container">
+                <p class="eyebrow">1. HOSTING</p>
+                <h2 class="section-title">Where the website is hosted</h2>
+
+                <ul class="list-group contact-list">
+                    <li class="list-group-item active" aria-current="true">Links</li>
+                    <li class="list-group-item"><b>Live website (GitHub Pages):</b>
+                        <a href="https://ahmedtmhassan.github.io/portfolio/"
+                            target="_blank">https://ahmedtmhassan.github.io/portfolio/</a>
+                    </li>
+                    <li class="list-group-item"><b>Source code:</b>
+                        <a href="https://github.com/AhmedTMHassan/portfolio"
+                            target="_blank">https://github.com/AhmedTMHassan/portfolio</a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section-pad section-tint">
+            <div class="container">
+                <p class="eyebrow">2. BOOTSTRAP COMPONENTS</p>
+                <h2 class="section-title">Bootstrap components used</h2>
+
+                <table class="table table-hover">
+                    <thead>
+                        <tr>
+                            <th>Component</th>
+                            <th>Where it is used</th>
+                            <th>Why</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Navbar (fixed-top, collapse, toggler)</td>
+                            <td>Main menu at the top of the page</td>
+                            <td>The navigation bar stays on screen the whole time, and on phones it shrinks down to a
+                                menu button.</td>
+                        </tr>
+                        <tr>
+                            <td>Nav pills</td>
+                            <td>Links in the navbar</td>
+                            <td>The current section is shown as a highlighted pill.</td>
+                        </tr>
+                        <tr>
+                            <td>Scrollspy</td>
+                            <td>Navbar links</td>
+                            <td>Highlights the menu link for the section the user is reading.</td>
+                        </tr>
+                        <tr>
+                            <td>Grid system (container, row, col, row-cols, gutters)</td>
+                            <td>Every section</td>
+                            <td>Responsive layout for mobile, tablet and desktop.</td>
+                        </tr>
+                        <tr>
+                            <td>Buttons (btn, btn-lg, btn-outline-dark, btn-close)</td>
+                            <td>Hero, projects, contact, modals</td>
+                            <td>Clear primary and secondary actions.</td>
+                        </tr>
+                        <tr>
+                            <td>Nav tabs and tab panes (fade)</td>
+                            <td>Education: Year 1 to Year 4</td>
+                            <td>Shows one year of modules at a time instead of one long list.</td>
+                        </tr>
+                        <tr>
+                            <td>Tables (table, table-hover)</td>
+                            <td>Education module grades</td>
+                            <td>Grades are easy to scan, and rows highlight on hover.</td>
+                        </tr>
+                        <tr>
+                            <td>Card (card-header, card-body, card-title, card-text, card-footer)</td>
+                            <td>Experience: IBM work placement</td>
+                            <td>Groups the role, duties and technologies into one block.</td>
+                        </tr>
+                        <tr>
+                            <td>Accordion and collapse</td>
+                            <td>Projects: Year 2, Year 3, Year 4</td>
+                            <td>Progressive disclosure: projects only show when a year is opened.</td>
+                        </tr>
+                        <tr>
+                            <td>Modal (modal-dialog-centered, modal-lg)</td>
+                            <td>Project details pop-up and contact card pop-up</td>
+                            <td>Shows extra detail without leaving the page.</td>
+                        </tr>
+                        <tr>
+                            <td>List group (with active first item)</td>
+                            <td>Skills, contact details, hobbies, contact modal</td>
+                            <td>Short lists with a clear heading item.</td>
+                        </tr>
+                        <tr>
+                            <td>Forms (form-control, form-select, form-check, form-label, invalid-feedback,
+                                needs-validation, was-validated)</td>
+                            <td>Contact form</td>
+                            <td>Accessible form with inline error messages.</td>
+                        </tr>
+                        <tr>
+                            <td>Alert (alert-success)</td>
+                            <td>Contact form success message</td>
+                            <td>Confirms that the form passed validation.</td>
+                        </tr>
+                        <tr>
+                            <td>Carousel (carousel-fade, indicators, controls, captions)</td>
+                            <td>Hobbies section</td>
+                            <td>Shows four hobbies in the space of one image.</td>
+                        </tr>
+                        <tr>
+                            <td>Utilities (d-flex, gap, ms-auto, text-center, img-fluid, d-none, visually-hidden)</td>
+                            <td>Throughout</td>
+                            <td>Spacing, alignment, responsive images and accessibility.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="section-pad">
+            <div class="container">
+                <p class="eyebrow">3. DYNAMIC FEATURES</p>
+                <h2 class="section-title">Custom JavaScript features</h2>
+                <p class="about-text">All of the JavaScript is in js/myScripts.js.</p>
+
+                <table class="table table-hover">
+                    <thead>
+                        <tr>
+                            <th>Feature</th>
+                            <th>What it does</th>
+                            <th>Why it is dynamic</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><b>Project details pop-up</b> (showProject)</td>
+                            <td>When you click "View details" on a project, the script reads that button's data
+                                attributes (title, description, technologies, image and GitHub link) and puts them into
+                                one modal that every project shares. If a project has no image, the image is hidden. If
+                                it has no GitHub link, an "In progress" label shows where the "View on GitHub" button
+                                would be.</td>
+                            <td>The modal shows different content depending on which project you click.</td>
+                        </tr>
+                        <tr>
+                            <td><b>Project count per year</b> (showCount)</td>
+                            <td>For each year in the accordion, the script counts the project tiles and puts the total
+                                in that year's header, for example "1 project" or "2 projects".</td>
+                            <td>The count comes from the tiles on the page, so adding a project changes the number
+                                automatically.</td>
+                        </tr>
+                        <tr>
+                            <td><b>A-grade counter</b></td>
+                            <td>The script goes through every grade in the Education tables, counts the A grades and
+                                puts the total in the Achievements section.</td>
+                            <td>The number is calculated from the tables.</td>
+                        </tr>
+                        <tr>
+                            <td><b>Contact form validation</b></td>
+                            <td>The script stops the form from submitting and checks each field. Any problems get an
+                                error message under the field, and the cursor jumps to the first one that's wrong.
+                                Once
+                                everything is valid, the visitor sees a thank-you message with their first name and the
+                                reason they picked, and the form is cleared.</td>
+                            <td>The message is built from what the visitor typed.</td>
+                        </tr>
+                        <tr>
+                            <td><b>Scrollspy</b></td>
+                            <td>Turns on Bootstrap Scrollspy for the navbar.</td>
+                            <td>The active menu link changes as the user scrolls.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="section-pad section-tint">
+            <div class="container">
+                <p class="eyebrow">4. UX PRINCIPLES</p>
+                <h2 class="section-title">UX principles applied</h2>
+                <p class="about-text">How I used the design and usability theory from class on the website.</p>
+
+                <table class="table table-hover">
+                    <thead>
+                        <tr>
+                            <th>Principle</th>
+                            <th>Where it is applied</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><b>Progressive disclosure</b></td>
+                            <td>Projects sit in an accordion grouped by year, Education uses tabs so you see one year
+                                at a time, and a project's full details only open in the pop-up. This keeps the page
+                                short, and visitors only open what they want to look at.</td>
+                        </tr>
+                        <tr>
+                            <td><b>Clear primary action</b></td>
+                            <td>The main buttons ("View my projects", "Let's talk", "Send message") are solid amber.
+                                Less important ones like "Get in touch" are outline buttons, so they don't pull as much
+                                attention.</td>
+                        </tr>
+                        <tr>
+                            <td><b>Required field marker</b></td>
+                            <td>The contact form says "Fields marked * are required", and each required label has a *
+                                next to it.</td>
+                        </tr>
+                        <tr>
+                            <td><b>Hover feedback</b></td>
+                            <td>When you hover, project images zoom in a little, table rows light up, menu links change
+                                colour and the achievement icons spin.</td>
+                        </tr>
+                        <tr>
+                            <td><b>Visibility of system status</b></td>
+                            <td>Scrollspy highlights the section you're currently in. When a year in the accordion is
+                                open, its arrow flips and the year turns navy. Once the form passes validation, a
+                                success message appears.</td>
+                        </tr>
+                        <tr>
+                            <td><b>Consistency and standards</b></td>
+                            <td>Each section follows the same layout: a small label, then a large title, then the
+                                content. The navy and amber colours, the tiles and the buttons are the same across the
+                                whole site.</td>
+                        </tr>
+                        <tr>
+                            <td><b>Recognition rather than recall</b></td>
+                            <td>The navbar is fixed to the top of the screen, so visitors can always see every section
+                                and don't have to remember where things are.</td>
+                        </tr>
+                        <tr>
+                            <td><b>Help users recognise and recover from errors</b></td>
+                            <td>If a field is wrong, the form puts a message under it and moves the cursor to the first
+                                problem, so the visitor knows what to fix.</td>
+                        </tr>
+                        <tr>
+                            <td><b>Aesthetic and minimalist design</b></td>
+                            <td>Only my two favourite projects are shown in full. The others are in the accordion, so
+                                the Projects section doesn't get cluttered.</td>
+                        </tr>
+                        <tr>
+                            <td><b>Proximity</b></td>
+                            <td>Related information is grouped in tiles, cards and list groups. For example, each skill
+                                area has its own list, and my IBM role, duties and technologies are all in one card.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><b>Similarity</b></td>
+                            <td>Amber is only used for things you can click or things that matter, so visitors learn
+                                that amber means "action". Every project tile has the same shape and layout.</td>
+                        </tr>
+                        <tr>
+                            <td><b>Focal point and figure/ground</b></td>
+                            <td>The hero photo has an amber ring around it so it's the first thing you notice. Pop-ups
+                                open over a dimmed page, which keeps attention on the pop-up.</td>
+                        </tr>
+                        <tr>
+                            <td><b>Responsive design</b></td>
+                            <td>The Bootstrap grid uses a different number of columns on phone, tablet and desktop, and
+                                on small screens the navbar shrinks to a menu button.</td>
+                        </tr>
+                        <tr>
+                            <td><b>Accessibility</b></td>
+                            <td>All images have alt text, all form fields have labels, buttons have aria-labels,
+                                decorative icons are hidden from screen readers, and the colours have strong contrast.
+                                You can use the menu, accordion, modals and carousel with just the keyboard.</td>
+                        </tr>
+                        <tr>
+                            <td><b>Inline validation and success state</b></td>
+                            <td>Error messages show up under the field they're about, and a green success message tells
+                                the visitor the form passed.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <span>&copy; 2026 Ahmed Hassan · Data Visualisation CA2</span>
+                <a href="index.html" class="back-top">Back to portfolio ↑</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
